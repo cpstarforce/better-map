@@ -1,0 +1,23 @@
+[
+  { "name": "Freeland", "abbreviation": "Freeland" },
+  { "name": "Club Penguin Armies", "abbreviation": "CPA" },
+  { "name": "CPA Battleground", "abbreviation": "CPAB" },
+  { "name": "CPA Judges", "abbreviation": "CPAJ" },
+  { "name": "Aliens", "abbreviation": "Aliens" },
+  { "name": "Army of Club Penguin", "abbreviation": "ACP" },
+  { "name": "Dark Warriors", "abbreviation": "DW" },
+  { "name": "Elite Guardians of Club Penguin", "abbreviation": "EGCP" },
+  { "name": "Help Force", "abbreviation": "HF" },
+  { "name": "Water Vikings", "abbreviation": "WV" },
+  { "name": "Penguins of Agartha", "abbreviation": "POA" },
+  { "name": "People's Imperial Confederation", "abbreviation": "PIC" },
+  { "name": "Rebel Penguin Federation", "abbreviation": "RPF" },
+  { "name": "Romans", "abbreviation": "Romans" },
+  { "name": "Scarlet Republic", "abbreviation": "SR" },
+  { "name": "Special Weapons and Tactics", "abbreviation": "SWAT" },
+  { "name": "Templars", "abbreviation": "TCP" },
+  { "name": "Void Troops", "abbreviation": "VT" },
+
+  { "name": "Secret Service", "abbreviation": "SS" },
+  { "name": "Winged Hussars", "abbreviation": "WH" }
+]

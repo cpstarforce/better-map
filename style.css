@@ -1,0 +1,10 @@
+
+
+.footer-text {
+        position: fixed left;
+        bottom: 10px;
+        right: 10px;
+        color: white;
+        font-size: 10px;
+        font-family: sans-serif;
+      }

@@ -1,0 +1,38 @@
+/* CSS FOR THE CPA MAP
+
+MAP DESIGN AND HIGHCHARTS DEVELOPMENT: df44 (Discord: .df44) (c) 2024 All Rights Reserved
+
+ARMY COLORS GO HERE!!!
+FOLLOW THE FOLLOWING STRUCTURE
+ARMYSHORT COMES FROM THE JAVASCRIPT AND IT IS THE CLASS MADE THERE
+
+.ARMYSHORT{
+  fill: #hexcode;
+}
+
+*/
+
+.CPA { fill: #87d1ff; }
+.CPAB { fill: #dd2100; }
+.CPAJ { fill: #ca2244; }
+.ACP { fill: #008000; }
+.Aliens { fill: #90ee90; }
+.DW { fill: #080808; }
+.EGCP { fill: grey; }
+.SWAT { fill: #00ff00; }
+.PIC { fill: #333399; }
+.DP { fill: #800000; }
+.TCP { fill: #ffcc00; }
+.RPF { fill: #000000; }
+.WH { fill: #A10000; }
+.HF { fill: #0000ff; }
+.SP { fill: #ff0000; }
+.SS { fill: #ff0000; }
+.Scars { fill: #e67e22; }
+.SR { fill: #a51010; }
+.TBV { fill: #10113d; }
+.POA { fill: #12690e; }
+.VT { fill: #3d0eac; }
+.FV { fill: #8b0000; }
+.Romans { fill: #cc0000; }
+.WV { fill: #000080; }
